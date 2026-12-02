@@ -144,7 +144,13 @@ h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1
 .faq { display: grid; gap: 10px; max-width: 800px; }
 .faq details { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 12px 16px; }
 .faq summary { cursor: pointer; font-weight: 700; }
-.faq details p { margin: 8px 0 2px; color: var(--muted); }
+.faq .ans { margin-top: 8px; color: var(--muted); display: grid; gap: 8px; }
+.faq .ans p, .faq .ans ul { margin: 0; }
+.faq .ans ul { padding-left: 1.3em; display: grid; gap: 4px; }
+.faq .ans .src { font-size: 0.85rem; }
+.faq .ans .src a { color: var(--ink); }
+.faq-group { margin-top: 30px; }
+.faq-group h2 { margin-bottom: 14px; }
 
 /* 关于 */
 .about { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 18px; align-items: start; max-width: 800px; }
@@ -164,3 +170,16 @@ footer { margin-top: 48px; padding-top: 18px; border-top: 1px solid var(--line);
   .hl { animation: none; }
   .card::before, .card::after { transition: none; }
 }
+
+/* 平台页：公开岗位、优点和不足 */
+.jobs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; }
+.job { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.job h3 { font-size: 1.05rem; }
+.job p { margin: 0; font-size: 0.93rem; }
+.job .pay { font-weight: 700; }
+.job .more { margin-top: auto; font-size: 0.88rem; }
+.pc { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 14px; }
+.pc > div { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 14px 16px; min-width: 0; }
+.pc h3 { font-size: 1rem; margin-bottom: 6px; }
+.pc ul { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; font-size: 0.95rem; }
+.prose .note { margin-top: -6px; }
