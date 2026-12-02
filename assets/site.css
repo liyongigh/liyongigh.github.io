@@ -83,9 +83,10 @@ h3 { margin: 0; font-family: var(--font-display); font-weight: 700; font-size: 1
 /* 平台卡片 */
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 20px; }
 .card {
-  position: relative; background: var(--surface); border: 1px solid var(--line); padding: 22px 20px 20px;
-  display: grid; gap: 10px; align-content: start; min-width: 0;
+  position: relative; background: var(--surface); border: 1px solid var(--line); padding: 22px 20px 22px;
+  display: flex; flex-direction: column; gap: 10px; min-width: 0;
 }
+.card .actions { margin-top: auto; padding-top: 8px; }
 .card::before, .card::after { content: ""; position: absolute; width: 14px; height: 14px; border: 2px solid var(--ink); transition: border-color 0.2s; }
 .card::before { top: -2px; left: -2px; border-right: 0; border-bottom: 0; }
 .card::after { bottom: -2px; right: -2px; border-left: 0; border-top: 0; }
