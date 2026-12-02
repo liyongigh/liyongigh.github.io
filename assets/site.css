@@ -39,6 +39,7 @@ img { max-width: 100%; }
 .wrap { max-width: 1040px; margin: 0 auto; }
 .narrow { max-width: 760px; }
 a { color: inherit; }
+p, li, dd, summary, .note { text-wrap: pretty; }
 :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
 
 /* 导航 */
@@ -64,7 +65,8 @@ h1 {
   font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.18; letter-spacing: -0.015em; text-wrap: balance; max-width: 22ch;
 }
 :lang(zh) h1 { letter-spacing: 0.01em; max-width: 16em; }
-.page h1 { font-size: clamp(1.8rem, 4.2vw, 2.7rem); }
+.page h1 { font-size: clamp(1.8rem, 4.2vw, 2.7rem); max-width: none; }
+.h1a, .h1b { display: block; }
 .hl {
   background-image: linear-gradient(transparent 52%, var(--hl) 52%, var(--hl) 94%, transparent 94%);
   background-repeat: no-repeat; background-size: 100% 100%;
@@ -72,8 +74,8 @@ h1 {
   -webkit-box-decoration-break: clone; box-decoration-break: clone;
 }
 @keyframes swipe { from { background-size: 0% 100%; } to { background-size: 100% 100%; } }
-.lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 1.05rem; }
-.disclose { margin: 0; max-width: 66ch; font-size: 0.88rem; color: var(--muted); padding-left: 12px; border-left: 3px solid var(--mark); }
+.lede { margin: 0; max-width: 44rem; color: var(--muted); font-size: 1.05rem; }
+.disclose { margin: 0; max-width: 44rem; font-size: 0.9rem; color: var(--muted); padding-left: 14px; border-left: 3px solid var(--mark); }
 
 /* 标题行 */
 .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; margin: 40px 0 16px; }
